@@ -1,0 +1,3 @@
+ZZORIN 1.1.0 - Fabric, Minecraft 1.21.11
+
+W pliku .github/workflows/build.yml ustaw gradle-version: 9.1.0

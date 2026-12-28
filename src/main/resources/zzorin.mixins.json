@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "package": "pl.zzorin.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["GameRendererMixin","MouseMixin","ParticleMixin","LevelRendererMixin","EntityCullMixin","BlockEntityMixin",
+    "NameTagMixin","FogMixin","AtlasMixin","ClientLevelMixin","GuiMixin","ToastMixin","BossMixin","MinecraftMixin","ScreenEffectMixin"],
+  "injectors": { "defaultRequire": 0 }
+}
